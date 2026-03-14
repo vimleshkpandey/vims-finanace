@@ -56,7 +56,7 @@ Vims Finanace is currently in **beta testing**.
 - N26 monthly PDF statement -> bank transactions
 
 ## Support
-Report issues here: `<<ADD_ISSUE_TRACKER_URL_HERE>>`
+Report issues here: `https://github.com/vimleshkpandey/vims-finanace/issues`
 
 When reporting, include:
 - App version
@@ -68,6 +68,3 @@ When reporting, include:
 Release notes: `RELEASE_NOTES.md`
 
 ---
-
-Before publishing, replace all `<<...>>` placeholders and keep screenshots updated under `screenshots/`.
-
