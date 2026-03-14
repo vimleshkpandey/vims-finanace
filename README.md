@@ -1,4 +1,5 @@
 # VimsFinance
+![Vimsfinance-logo.png](screenshots/desktoplogo.png))
 
 Track money across accounts, budgets, and investments in one place.
 
